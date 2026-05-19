@@ -58,24 +58,33 @@ WeChat 讨论 → blueprints/ch01.md → draft/ch01.md → revision/ → final/
 
 ```
 novel/
-├── README.md        ← 项目概览、进度跟踪
-├── outline.md       ← 大纲与章节规划
-├── writing-guide.md ← 风格指南（必须遵守）
-├── blueprints/      ← 📐 每章蓝图（写稿前定计划）
-│   ├── TEMPLATE.md  ← 蓝图模板
-│   ├── ch01.md      ← 第一章计划
-│   └── ch*.md       ← 后续章节计划
-├── world/           ← 世界观设定
-│   ├── characters   ← 人物设定
-│   ├── timeline     ← 时间线
-│   └── settings     ← 场景/地理设定
-├── draft/           ← 📝 初稿
-├── revision/        ← 修订版
-├── final/           ← 终稿
-├── notes/           ← 灵感、随笔、碎片想法
-│   ├── ideas.md     ← 灵感池
-│   └── snippets.md  ← 片段/片段场景
-└── tools/           ← 辅助脚本
+├── README.md                ← 项目概览、进度跟踪
+├── outline.md               ← 大纲与章节规划
+├── writing-guide.md         ← 风格指南（AI 语气检查、叙事七宗罪等）
+├── revision-checklist.md    ← ✅ AI 写后自检清单（交付前逐项过）
+├── chapter-progress.md      ← 📊 全局进度表（章节状态、字数）
+├── plot-threads.md          ← 🧵 情节线索追踪（主副线、伏笔）
+├── glossary.md              ← 📖 术语表（人名、地名、概念统一）
+├── pre-write-routine.md     ← 🤖 AI 写前例行程序（内部操作手册）
+├── blueprints/              ← 📐 每章蓝图（写稿前定计划）
+│   ├── TEMPLATE.md          ← 蓝图模板（含9大字段）
+│   ├── ch01.md              ← 第一章计划
+│   └── ch*.md               ← 后续章节计划
+├── world/                   ← 世界观设定
+│   ├── characters.md        ← 人物设定（总览表）
+│   ├── characters/          ← 👤 人物卡（每人独立文件）
+│   │   └── TEMPLATE.md      ← 人物卡模板
+│   ├── timeline.md          ← 📅 时间线
+│   └── settings.md          ← 🌍 场景/地理设定
+├── draft/                   ← 📝 初稿（ch01.md, ch02.md ...）
+├── revision/                ← 修订版
+├── final/                   ← 终稿
+├── notes/                   ← 灵感、随笔、碎片想法
+│   ├── ideas.md             ← 灵感池
+│   └── snippets.md          ← 片段/片段场景
+└── tools/                   ← 辅助脚本
+    ├── wordcount.sh         ← 字数统计
+    └── build.sh             ← 合并输出
 ```
 
 ## 写作规范
