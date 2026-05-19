@@ -43,13 +43,48 @@ novel/
 - **灵感管理**：分文件、随时记录到 `notes/`
 - **AI 辅助**：Hermes Agent 帮助大纲、润色、续写
 
+### 工作流程
+
+1. **聊** — 在 WeChat 上讨论故事方向、章节想法
+2. **定蓝图** — 想法整理到 `blueprints/chNN.md`（每章独立计划）
+3. **写成稿** — 我参考蓝图写 `draft/chNN.md`
+4. **修** — 修订版放 `revision/`，定稿放 `final/`
+
+```
+WeChat 讨论 → blueprints/ch01.md → draft/ch01.md → revision/ → final/
+```
+
+## 目录结构
+
+```
+novel/
+├── README.md        ← 项目概览、进度跟踪
+├── outline.md       ← 大纲与章节规划
+├── writing-guide.md ← 风格指南（必须遵守）
+├── blueprints/      ← 📐 每章蓝图（写稿前定计划）
+│   ├── TEMPLATE.md  ← 蓝图模板
+│   ├── ch01.md      ← 第一章计划
+│   └── ch*.md       ← 后续章节计划
+├── world/           ← 世界观设定
+│   ├── characters   ← 人物设定
+│   ├── timeline     ← 时间线
+│   └── settings     ← 场景/地理设定
+├── draft/           ← 📝 初稿
+├── revision/        ← 修订版
+├── final/           ← 终稿
+├── notes/           ← 灵感、随笔、碎片想法
+│   ├── ideas.md     ← 灵感池
+│   └── snippets.md  ← 片段/片段场景
+└── tools/           ← 辅助脚本
+```
+
 ## 写作规范
 
 ### 文件规范
 1. 每章一个 `.md` 文件，命名 `chNN.md`
-2. 初稿放 `draft/`，改完后复制到 `revision/` 再修改
-3. 定稿后复制到 `final/`
-4. 大纲章节对应关系：`outline.md` → `draft/ch*.md`
+2. 先在 `blueprints/chNN.md` 定计划，再写 `draft/chNN.md`
+3. 初稿放 `draft/`，改完后复制到 `revision/` 再修改
+4. 定稿后复制到 `final/`
 
 ### 风格要求
 写作时必须严格遵守 `writing-guide.md` 中的风格规范，包括：
